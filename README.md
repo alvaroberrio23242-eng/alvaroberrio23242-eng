@@ -1,6 +1,6 @@
-<h1 align="center">├ülvaro Benjam├¡n Berr├¡o</h1>
-<p align="center"><b>Desarrollador Python (Flask) ┬À Backend ┬À Pruebas automatizadas ┬À IA aplicada (RAG)</b></p>
-<p align="center">Medell├¡n, Colombia ┬À Busco mi primera oportunidad como aprendiz o desarrollador junior (remoto o Medell├¡n)<br><i>Open to junior / apprentice remote backend roles</i></p>
+<h1 align="center">Álvaro Benjamín Berrío</h1>
+<p align="center"><b>Desarrollador Python (Flask) · Backend · Pruebas automatizadas · IA aplicada (RAG)</b></p>
+<p align="center">Medellín, Colombia · Busco mi primera oportunidad como aprendiz o desarrollador junior (remoto o Medellín)<br><i>Open to junior / apprentice remote backend roles</i></p>
 
 <p align="center">
   <a href="mailto:berriobenjamin16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -12,45 +12,45 @@
 ![Demos online](https://img.shields.io/badge/Demos-8%2F8%20online-brightgreen)
 <!-- DEMOS:AUTO-END -->
 
-## ­ƒæï Sobre m├¡
+## 👋 Sobre mí
 
-Construyo aplicaciones web con Python y Flask: base de datos, pruebas automatizadas, integraci├│n continua, despliegue y documentaci├│n. No doy nada por terminado hasta probarlo. Retomo mis estudios de sistemas en julio de 2027.
+Construyo aplicaciones web con Python y Flask: base de datos, pruebas automatizadas, integración continua, despliegue y documentación. No doy nada por terminado hasta probarlo. Retomo mis estudios de sistemas en julio de 2027.
 
-## Ô¡É Proyectos destacados
+## ⭐ Proyectos destacados
 
-| Proyecto | Qu├® demuestra | Enlaces |
+| Proyecto | Qué demuestra | Enlaces |
 |---|---|---|
-| **Berr├¡o AI Platform** | Agente RAG (Flask, BM25, Gemini) que responde sobre mis proyectos, con script de evaluaci├│n, `/health`, logging y 45 pruebas | [Demo](https://berrio-ai-platform.onrender.com) ┬À [C├│digo](https://github.com/alvaroberrio23242-eng/berrio-ai-platform) |
-| **OSINT Search Pro** | Auditor├¡a de seguridad: correg├¡ SSRF y XSS. 67 pruebas y CI en GitHub Actions | [Demo](https://osint-search-pro.onrender.com/) ┬À [C├│digo](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro) |
-| **CodeAudit** | An├ílisis est├ítico (AST) de repos Flask: secretos, inyecciones, SSRF | [Demo](https://codeaudit-zxc5.onrender.com) ┬À ­ƒöÆ repo privado |
-| **EduPack Builder** | Paquetes educativos con licencias verificadas y validaci├│n de archivos (pytest) | [Demo](https://edupack-builder.onrender.com) ┬À [C├│digo](https://github.com/alvaroberrio23242-eng/EduPack-Builder) |
-| **SalsaQuest** | Flask + SQLAlchemy + Leaflet: mapa y l├¡nea del tiempo de la salsa en Medell├¡n | [Demo](https://salsaquest-1.onrender.com/) ┬À [C├│digo](https://github.com/alvaroberrio23242-eng/salsaquest) |
-| **LAP Video** | Editor de video con cola en segundo plano y FFmpeg | [Demo](https://lap-video.onrender.com/) ┬À ­ƒöÆ repo privado |
+| **Berrío AI Platform** | Agente RAG (Flask, BM25, Gemini) que responde sobre mis proyectos, con script de evaluación, `/health`, logging y 45 pruebas | [Demo](https://berrio-ai-platform.onrender.com) · 🔒 repo privado |
+| **OSINT Search Pro** | Auditoría de seguridad: corregí SSRF y XSS. 67 pruebas y CI en GitHub Actions | [Demo](https://osint-search-pro.onrender.com/) · [Código](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro) |
+| **CodeAudit** | Análisis estático (AST) de repos Flask: secretos, inyecciones, SSRF | [Demo](https://codeaudit-zxc5.onrender.com) · 🔒 repo privado |
+| **EduPack Builder** | Paquetes educativos con licencias verificadas y validación de archivos (pytest) | [Demo](https://edupack-builder.onrender.com) · [Código](https://github.com/alvaroberrio23242-eng/EduPack-Builder) |
+| **SalsaQuest** | Flask + SQLAlchemy + Leaflet: mapa y línea del tiempo de la salsa en Medellín | [Demo](https://salsaquest-1.onrender.com/) · [Código](https://github.com/alvaroberrio23242-eng/salsaquest) |
+| **LAP Video** | Editor de video con cola en segundo plano y FFmpeg | [Demo](https://lap-video.onrender.com/) · 🔒 repo privado |
 
-> Los demos est├ín en planes gratuitos: si llevan tiempo sin visitas, la primera carga puede tardar hasta un minuto.
+> Los demos están en planes gratuitos: si llevan tiempo sin visitas, la primera carga puede tardar hasta un minuto.
 
-## ­ƒƒó Estado de las demos
+## 🟢 Estado de las demos
 
 <!-- PROJECTS:AUTO-START -->
 | Proyecto | Estado | Demo | Repo |
 | --- | --- | --- | --- |
-| ­ƒöÄ **OSINT Search Pro** | ­ƒƒí Online (despertando) | [Ver Ôåù](https://osint-search-pro.onrender.com/) | [C├│digo Ôåù](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro) |
-| ­ƒÄÁ **SalsaQuest** | ­ƒƒí Online (despertando) | [Ver Ôåù](https://salsaquest-1.onrender.com/) | [C├│digo Ôåù](https://github.com/alvaroberrio23242-eng/salsaquest) |
-| ­ƒôÜ **EduPack Builder** | ­ƒƒí Online (despertando) | [Ver Ôåù](https://edupack-builder.onrender.com/) | [C├│digo Ôåù](https://github.com/alvaroberrio23242-eng/EduPack-Builder) |
-| ­ƒÄ© **RockQuest** | ­ƒƒí Online (despertando) | [Ver Ôåù](https://rockquest.onrender.com/) | [C├│digo Ôåù](https://github.com/alvaroberrio23242-eng/rockquest) |
-| ­ƒÅƒ´©Å **Aventura Antioque├▒a** | ­ƒƒó Online | [Ver Ôåù](https://alvaroberrio23242-eng.github.io/aventura-antioquena-web/) | [C├│digo Ôåù](https://github.com/alvaroberrio23242-eng/aventura-antioquena-web) |
-| ­ƒîÉ **Portfolio Hub** | ­ƒƒó Online | [Ver Ôåù](https://alvaroberrio23242-eng.github.io/portfolio-hub/) | [C├│digo Ôåù](https://github.com/alvaroberrio23242-eng/portfolio-hub) |
-| ­ƒøí´©Å **CodeAudit** | ­ƒƒí Online (despertando) | [Ver Ôåù](https://codeaudit-zxc5.onrender.com/) | ­ƒöÆ Privado |
-| ­ƒÄ¼ **LAP Video** | ­ƒƒí Online (despertando) | [Ver Ôåù](https://lap-video.onrender.com/) | ­ƒöÆ Privado |
-| ­ƒÄñ **Benja Karaoke** | ­ƒÜº En desarrollo | [Ver Ôåù](https://alvaroberrio23242-eng.github.io/benja-karaoque/karaoke.html) | [C├│digo Ôåù](https://github.com/alvaroberrio23242-eng/benja-karaoque) |
-| ­ƒÆ░ **Berr├¡o Budget** | ­ƒÜº En desarrollo | [Ver Ôåù](https://berrio-budget.vercel.app/) | ­ƒöÆ Privado |
+| 🔎 **OSINT Search Pro** | 🟡 Online (despertando) | [Ver ↗](https://osint-search-pro.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro) |
+| 🎵 **SalsaQuest** | 🟡 Online (despertando) | [Ver ↗](https://salsaquest-1.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/salsaquest) |
+| 📚 **EduPack Builder** | 🟡 Online (despertando) | [Ver ↗](https://edupack-builder.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/EduPack-Builder) |
+| 🎸 **RockQuest** | 🟡 Online (despertando) | [Ver ↗](https://rockquest.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/rockquest) |
+| 🏟️ **Aventura Antioqueña** | 🟢 Online | [Ver ↗](https://alvaroberrio23242-eng.github.io/aventura-antioquena-web/) | [Código ↗](https://github.com/alvaroberrio23242-eng/aventura-antioquena-web) |
+| 🌐 **Portfolio Hub** | 🟢 Online | [Ver ↗](https://alvaroberrio23242-eng.github.io/portfolio-hub/) | [Código ↗](https://github.com/alvaroberrio23242-eng/portfolio-hub) |
+| 🛡️ **CodeAudit** | 🟡 Online (despertando) | [Ver ↗](https://codeaudit-zxc5.onrender.com/) | 🔒 Privado |
+| 🎬 **LAP Video** | 🟡 Online (despertando) | [Ver ↗](https://lap-video.onrender.com/) | 🔒 Privado |
+| 🎤 **Benja Karaoke** | 🚧 En desarrollo | [Ver ↗](https://alvaroberrio23242-eng.github.io/benja-karaoque/karaoke.html) | [Código ↗](https://github.com/alvaroberrio23242-eng/benja-karaoque) |
+| 💰 **Berrío Budget** | 🚧 En desarrollo | [Ver ↗](https://berrio-budget.vercel.app/) | 🔒 Privado |
 <!-- PROJECTS:AUTO-END -->
 
-## ­ƒº¡ C├│mo trabajo
+## 🧭 Cómo trabajo
 
-Alcance ÔåÆ arquitectura ÔåÆ MVP ÔåÆ pruebas y seguridad ÔåÆ documentaci├│n. Cambios peque├▒os y verificados antes de dar algo por terminado.
+Alcance → arquitectura → MVP → pruebas y seguridad → documentación. Cambios pequeños y verificados antes de dar algo por terminado.
 
-## ­ƒøá´©Å Tecnolog├¡as
+## 🛠️ Tecnologías
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
@@ -67,14 +67,14 @@ Alcance ÔåÆ arquitectura ÔåÆ MVP ÔåÆ pruebas y seguridad ÔåÆ documen
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)
 
-## ­ƒö¿ Ahora estoy construyendo
+## 🔨 Ahora estoy construyendo
 
-- **Berr├¡o AI Platform:** ampliar el agente RAG a m├ís proyectos, con umbral de abstenci├│n para no inventar respuestas.
-- **Calidad y seguridad:** integraci├│n continua y pruebas en todos mis repos.
-- **Ruta Salsera de Medell├¡n**, dentro de SalsaQuest.
+- **Berrío AI Platform:** ampliar el agente RAG a más proyectos, con umbral de abstención para no inventar respuestas.
+- **Calidad y seguridad:** integración continua y pruebas en todos mis repos.
+- **Ruta Salsera de Medellín**, dentro de SalsaQuest.
 
-## ­ƒñØ Trabajemos juntos
+## 🤝 Trabajemos juntos
 
-Busco una posici├│n de **aprendiz o desarrollador junior** en Python, backend o aplicaciones web.
+Busco una posición de **aprendiz o desarrollador junior** en Python, backend o aplicaciones web.
 
-­ƒôº [berriobenjamin16@gmail.com](mailto:berriobenjamin16@gmail.com) ┬À ­ƒÆ╝ [LinkedIn](https://www.linkedin.com/in/alvaro-benjamin-berrio-cabello-56a449434/) ┬À ­ƒîÉ [Portafolio](https://portfolio-hub-90zb.onrender.com/)
+📧 [berriobenjamin16@gmail.com](mailto:berriobenjamin16@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/alvaro-benjamin-berrio-cabello-56a449434/) · 🌐 [Portafolio](https://portfolio-hub-90zb.onrender.com/)
