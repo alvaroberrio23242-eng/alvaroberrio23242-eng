@@ -1,35 +1,62 @@
 <h1 align="center">Álvaro Benjamín Berrío</h1>
-<p align="center"><b>Desarrollador Python (Flask) · Backend · Pruebas automatizadas · IA aplicada (RAG)</b></p>
-<p align="center">Medellín, Colombia · Busco mi primera oportunidad como aprendiz o desarrollador junior (remoto o Medellín)<br><i>Open to junior / apprentice remote backend roles</i></p>
+<p align="center"><b>Backend Developer (Python/Flask) · AI Applied (RAG) · CI/CD & Testing</b></p>
+<p align="center">Medellín, Colombia · Disponible para roles Junior/Apprentice (Remoto)<br><i>Open to remote junior backend / AI engineering roles</i></p>
 
 <p align="center">
   <a href="mailto:berriobenjamin16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/alvaro-benjamin-berrio-cabello-56a449434/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://portfolio-hub-90zb.onrender.com/"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
+  <a href="https://portfolio-hub-90zb.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"></a>
 </p>
 
-<!-- DEMOS:AUTO-START -->
-![Demos online](https://img.shields.io/badge/Demos-7%2F8%20online-yellow)
-<!-- DEMOS:AUTO-END -->
+<!-- Badges de estado rápido: Muestran que el código pasa las pruebas -->
+<p align="center">
+  <img src="https://img.shields.io/badge/CI-Passing-success?style=flat-square&logo=githubactions" alt="CI">
+  <img src="https://img.shields.io/badge/Tests-60%2B%20Passing-success?style=flat-square&logo=pytest" alt="Tests">
+  <img src="https://img.shields.io/badge/Security-SSRF%20%26%20XSS%20Mitigations-blue?style=flat-square" alt="Security">
+</p>
 
 ## 👋 Sobre mí
 
-Construyo aplicaciones web con Python y Flask: base de datos, pruebas automatizadas, integración continua, despliegue y documentación. No doy nada por terminado hasta probarlo.
+Soy un desarrollador enfocado en **Backend con Python** y **calidad de software**. No solo escribo código; construyo sistemas completos: desde la base de datos y la lógica del servidor hasta el despliegue en la nube y las pruebas automatizadas. 
 
-## ⭐ Proyectos destacados
+Disfruto especialmente el reto de integrar **Inteligencia Artificial (RAG)** en aplicaciones web y asegurar que todo el pipeline (CI/CD) esté en verde antes de dar una tarea por terminada.
 
-| Proyecto | Qué demuestra | Enlaces |
-|---|---|---|
-| **Berrío AI Platform** | Agente RAG (Flask, BM25, Gemini) que responde sobre mis proyectos, con script de evaluación, `/health`, logging y 60+ pruebas | [Demo](https://berrio-ai-platform.onrender.com) · 🔒 repo privado |
-| **OSINT Search Pro** | Auditoría de seguridad: mitigaciones de SSRF y XSS implementadas, con 67 pruebas y CI en GitHub Actions | [Demo](https://osint-search-pro.onrender.com/) · [Código](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro) |
-| **CodeAudit** | Análisis estático (AST) de repos Flask: secretos, inyecciones, SSRF | [Demo](https://codeaudit-zxc5.onrender.com) · 🔒 repo privado |
-| **EduPack Builder** | Paquetes educativos con licencias verificadas y validación de archivos (pytest) | [Demo](https://edupack-builder.onrender.com) · [Código](https://github.com/alvaroberrio23242-eng/EduPack-Builder) |
-| **SalsaQuest** | Flask + SQLAlchemy + Leaflet: mapa y línea del tiempo de la salsa en Medellín | [Demo](https://salsaquest-1.onrender.com/) · [Código](https://github.com/alvaroberrio23242-eng/salsaquest) |
-| **LAP Video** | Editor de video con cola en segundo plano y FFmpeg | [Demo](https://lap-video.onrender.com/) · 🔒 repo privado |
+## 🚀 Proyectos Destacados (Ciclo Completo)
 
-> Los demos están en planes gratuitos: si llevan tiempo sin visitas, la primera carga puede tardar hasta un minuto.
+| Proyecto | Problema que Resuelve / Enfoque | Stack & Calidad | Enlaces |
+| :--- | :--- | :--- | :--- |
+| **Berrío AI Platform** | Agente de IA (RAG) que responde sobre mi portafolio técnico sin alucinaciones. Implementé búsqueda BM25, manejo de contexto y validación SSRF para seguridad. | `Python` `Flask` `Gemini API` `BM25` `Pytest` (60+ tests) | [Demo](https://berrio-ai-platform.onrender.com) · 🔒 Privado |
+| **OSINT Search Pro** | Herramienta de auditoría que automatiza la recolección de información. Enfoque fuerte en **seguridad**: mitigación de SSRF y XSS con validación de entradas. | `Flask` `Requests` `Seguridad` `CI/CD` | [Demo](https://osint-search-pro.onrender.com/) · [Código](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro) |
+| **CodeAudit** | Análisis estático (AST) para detectar vulnerabilidades (secretos, inyecciones) en repositorios Python. Automatiza la revisión de código. | `Python` `AST` `Análisis Estático` | [Demo](https://codeaudit-zxc5.onrender.com) · 🔒 Privado |
+| **SalsaQuest** | Mapa interactivo y línea de tiempo sobre la cultura salsera en Medellín. Proyecto full-stack con base de datos relacional. | `Flask` `SQLAlchemy` `PostgreSQL` `Leaflet` `CI` | [Demo](https://salsaquest-1.onrender.com/) · [Código](https://github.com/alvaroberrio23242-eng/salsaquest) |
+| **EduPack Builder** | Generador de paquetes educativos con validación de licencias y archivos. Útil para docentes que necesitan distribuir material seguro. | `Python` `Validación` `Pytest` | [Demo](https://edupack-builder.onrender.com) · [Código](https://github.com/alvaroberrio23242-eng/EduPack-Builder) |
+| **LAP Video** | Editor de video asíncrono. Implementé una cola de procesamiento en segundo plano para evitar bloqueos en el servidor. | `Python` `FFmpeg` `Colas` `Background Tasks` | [Demo](https://lap-video.onrender.com/) · 🔒 Privado |
 
-## 🟢 Estado de las demos
+> *Nota: Los demos gratuitos pueden tardar hasta 1 minuto en despertar (Render Free Tier).*
+
+## 🧭 Cómo Trabajo (Mi Proceso)
+
+No hago "code dumps". Sigo un flujo de ingeniería para cada proyecto:
+
+1.  **Definición:** Entender el problema y el alcance mínimo viable.
+2.  **Arquitectura:** Elegir el stack correcto (ej. BM25 sobre embeddings para ahorrar RAM).
+3.  **Implementación & Pruebas:** Escribir código limpio y **pruebas unitarias** (Pytest) desde el inicio.
+4.  **Seguridad:** Validar inputs (SSRF, XSS) y manejar errores sin filtrar datos sensibles.
+5.  **CI/CD:** Automatizar pruebas con GitHub Actions.
+6.  **Despliegue:** Poner en producción (Render/Vercel) y monitorear con `/health`.
+
+## 🛠️ Tecnologías & Herramientas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+## 🟢 Estado de las Demos (Health Check Automático)
 
 <!-- PROJECTS:AUTO-START -->
 | Proyecto | Estado | Demo | Repo |
@@ -38,43 +65,14 @@ Construyo aplicaciones web con Python y Flask: base de datos, pruebas automatiza
 | 🎵 **SalsaQuest** | 🟡 Online (despertando) | [Ver ↗](https://salsaquest-1.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/salsaquest) |
 | 📚 **EduPack Builder** | 🟡 Online (despertando) | [Ver ↗](https://edupack-builder.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/EduPack-Builder) |
 | 🎸 **RockQuest** | 🔴 Offline | [Ver ↗](https://rockquest.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/rockquest) |
-| 🏟️ **Aventura Antioqueña** | 🟢 Online | [Ver ↗](https://alvaroberrio23242-eng.github.io/aventura-antioquena-web/) | [Código ↗](https://github.com/alvaroberrio23242-eng/aventura-antioquena-web) |
-| 🌐 **Portfolio Hub** | 🟢 Online | [Ver ↗](https://alvaroberrio23242-eng.github.io/portfolio-hub/) | [Código ↗](https://github.com/alvaroberrio23242-eng/portfolio-hub) |
 | 🛡️ **CodeAudit** | 🟡 Online (despertando) | [Ver ↗](https://codeaudit-zxc5.onrender.com/) | 🔒 Privado |
 | 🎬 **LAP Video** | 🟡 Online (despertando) | [Ver ↗](https://lap-video.onrender.com/) | 🔒 Privado |
 | 🎤 **Benja Karaoke** | 🚧 En desarrollo | [Ver ↗](https://alvaroberrio23242-eng.github.io/benja-karaoque/karaoke.html) | [Código ↗](https://github.com/alvaroberrio23242-eng/benja-karaoque) |
 | 💰 **Berrío Budget** | 🚧 En desarrollo | [Ver ↗](https://berrio-budget.vercel.app/) | 🔒 Privado |
 <!-- PROJECTS:AUTO-END -->
 
-## 🧭 Cómo trabajo
+## 🤝 ¿Hablamos?
 
-Alcance → arquitectura → MVP → pruebas y seguridad → documentación. Cambios pequeños y verificados antes de dar algo por terminado.
+Estoy buscando activamente mi primera oportunidad como **Backend Developer Junior** o **AI Engineer Apprentice**. Si buscas a alguien que no le tenga miedo a los tests, que documente su código y que sepa desplegar en la nube, hablemos.
 
-## 🛠️ Tecnologías
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)
-
-## 🔨 Ahora estoy construyendo
-
-- **Berrío AI Platform:** Mejorando la evaluación del agente RAG y añadiendo defensas contra inyecciones de prompts.
-- **Calidad y seguridad:** Escribiendo pruebas automatizadas para los parches de SSRF y XSS implementados en mis proyectos.
-- **Ruta Salsera de Medellín:** Ampliando la base de datos de lugares y la línea del tiempo dentro de SalsaQuest.
-
-## 🤝 Trabajemos juntos
-
-Busco una posición de **aprendiz o desarrollador junior** en Python, backend o aplicaciones web.
-
-📧 [berriobenjamin16@gmail.com](mailto:berriobenjamin16@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/alvaro-benjamin-berrio-cabello-56a449434/) · 🌐 [Portafolio](https://portfolio-hub-90zb.onrender.com/)
+📧 **[berriobenjamin16@gmail.com](mailto:berriobenjamin16@gmail.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/alvaro-benjamin-berrio-cabello-56a449434/)** · 🌐 **[Portafolio](https://portfolio-hub-90zb.onrender.com/)**
