@@ -69,14 +69,12 @@ Alcance → arquitectura → MVP → pruebas y seguridad → documentación. Cam
 
 ## 🔨 Ahora estoy construyendo
 
-- **Berrío AI Platform:** Mejorando la evaluación del agente RAG y reforzando la seguridad contra inyecciones de prompts.
-- **Calidad y seguridad:** Implementando pruebas automatizadas para mitigar vulnerabilidades (SSRF, XSS) en mis despliegues.
+- **Berrío AI Platform:** Mejorando la evaluación del agente RAG y añadiendo defensas contra inyecciones de prompts.
+- **Calidad y seguridad:** Escribiendo pruebas automatizadas para los parches de SSRF y XSS implementados en mis proyectos.
 - **Ruta Salsera de Medellín:** Ampliando la base de datos de lugares y la línea del tiempo dentro de SalsaQuest.
 
 ## 🤝 Trabajemos juntos
 
-Si buscas un desarrollador junior con iniciativa, capacidad de aprendizaje rápido y obsesión por el código limpio y probado, ¡hablemos!
+Busco una posición de **aprendiz o desarrollador junior** en Python, backend o aplicaciones web.
 
-<p align="center">
-  <a href="mailto:berriobenjamin16@gmail.com"><img src="https://img.shields.io/badge/Envíame_un_correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+📧 [berriobenjamin16@gmail.com](mailto:berriobenjamin16@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/alvaro-benjamin-berrio-cabello-56a449434/) · 🌐 [Portafolio](https://portfolio-hub-90zb.onrender.com/)
