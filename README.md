@@ -20,8 +20,10 @@ Construyo aplicaciones web con Python y Flask: base de datos, pruebas automatiza
 
 - 🔐 **Seguridad con commits públicos:** corregí SSRF ([3ee1632](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro/commit/3ee1632)) y XSS ([ab72315](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro/commit/ab72315)) en OSINT Search Pro, con pruebas y CI.
 - 🤖 **Agente RAG en vivo:** pregúntale por mis proyectos. [Probar el demo](https://berrio-ai-platform.onrender.com)
-- 🧪 **RAG con evaluación y CI públicos:** [berrio-rag-agent](https://github.com/alvaroberrio23242-eng/berrio-rag-agent): BM25 + Gemini (function calling), 63 pruebas automatizadas, evaluación de recuperación en cada ejecución del CI (20 preguntas fijas; muestra pequeña, no es un benchmark) y abstención cuando el índice no cubre la pregunta. [![CI](https://github.com/alvaroberrio23242-eng/berrio-rag-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/alvaroberrio23242-eng/berrio-rag-agent/actions/workflows/ci.yml)
+- 🧪 **RAG con evaluación y CI públicos:** [berrio-rag-agent](https://github.com/alvaroberrio23242-eng/berrio-rag-agent): BM25 + Gemini (function calling), 71 pruebas automatizadas, evaluación de recuperación en cada ejecución del CI (20 preguntas fijas; muestra pequeña, no es un benchmark) y abstención cuando el índice no cubre la pregunta. [![CI](https://github.com/alvaroberrio23242-eng/berrio-rag-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/alvaroberrio23242-eng/berrio-rag-agent/actions/workflows/ci.yml)
 - 📦 **API REST en TypeScript:** [items-api-ts](https://github.com/alvaroberrio23242-eng/items-api-ts), inventario de ítems con Express y PostgreSQL.
+- 🏢 **API de datos maestros:** [master-data-guard](https://github.com/alvaroberrio23242-eng/master-data-guard): validación de NIT con dígito de verificación, tablas de parámetros y auditoría de cambios (antes/después); 38 pruebas y CI.
+- 💬 **Bot de atención multicanal:** [berrio-msg-bot](https://github.com/alvaroberrio23242-eng/berrio-msg-bot): flujo de calificación y derivación a una persona, adaptadores de Telegram y WhatsApp con verificación de firma HMAC, pruebas y CI.
 - 🟢 **Estado de demos automático:** una acción de GitHub revisa mis demos cada día (tabla de abajo).
 
 ## ⭐ Proyectos destacados
@@ -30,6 +32,8 @@ Construyo aplicaciones web con Python y Flask: base de datos, pruebas automatiza
 |---|---|---|
 | **Berrío RAG Agent** | Responder sobre mis proyectos sin inventar: BM25 en Python puro + Gemini (function calling), evaluación de recuperación en cada CI y abstención cuando faltan términos en el índice | [Código](https://github.com/alvaroberrio23242-eng/berrio-rag-agent) |
 | **items-api-ts** | Gestión de inventario por API: REST con TypeScript, Express y PostgreSQL | [Código](https://github.com/alvaroberrio23242-eng/items-api-ts) |
+| **master-data-guard** | Datos maestros de proveedores consistentes: validación de NIT con dígito de verificación, parámetros que controlan los valores válidos y auditoría de cada cambio | [Código](https://github.com/alvaroberrio23242-eng/master-data-guard) |
+| **berrio-msg-bot** | Atención al cliente por mensajería: flujo de calificación, derivación a una persona y adaptadores de Telegram y WhatsApp | [Código](https://github.com/alvaroberrio23242-eng/berrio-msg-bot) |
 | **Berrío AI Platform** | Responder sobre mis proyectos sin inventar: agente RAG (Flask, BM25, Gemini) con script de evaluación, límites de uso y validación SSRF | [Demo](https://berrio-ai-platform.onrender.com) · [Núcleo del agente (público)](https://github.com/alvaroberrio23242-eng/berrio-rag-agent) · 🔒 repo privado |
 | **OSINT Search Pro** | Búsqueda de fuentes abiertas con peticiones externas seguras: SSRF y XSS corregidos, pruebas y CI en GitHub Actions | [Demo](https://osint-search-pro.onrender.com/) · [Código](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro) |
 | **CodeAudit** | Revisar código a mano es lento: análisis estático (AST) de repos Flask para secretos, inyecciones y SSRF | [Demo](https://codeaudit-zxc5.onrender.com) · 🔒 repo privado |
