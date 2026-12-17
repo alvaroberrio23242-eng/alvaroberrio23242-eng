@@ -9,7 +9,7 @@
 </p>
 
 <!-- DEMOS:AUTO-START -->
-![Demos online](https://img.shields.io/badge/Demos-8%2F8%20online-brightgreen)
+![Demos online](https://img.shields.io/badge/Demos-7%2F8%20online-yellow)
 <!-- DEMOS:AUTO-END -->
 
 ## 👋 Sobre mí
@@ -69,7 +69,7 @@ graph TD
 | Proyecto | Estado | Demo | Repo |
 | --- | --- | --- | --- |
 | 🔎 **OSINT Search Pro** | 🟡 Online (despertando) | [Ver ↗](https://osint-search-pro.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/OSINT_Search_Pro) |
-| 🎵 **SalsaQuest** | 🟡 Online (despertando) | [Ver ↗](https://salsaquest-1.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/salsaquest) |
+| 🎵 **SalsaQuest** | 🔴 Offline | [Ver ↗](https://salsaquest-1.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/salsaquest) |
 | 📚 **EduPack Builder** | 🟡 Online (despertando) | [Ver ↗](https://edupack-builder.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/EduPack-Builder) |
 | 🎸 **RockQuest** | 🟡 Online (despertando) | [Ver ↗](https://rockquest.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/rockquest) |
 | 🏟️ **Aventura Antioqueña** | 🟢 Online | [Ver ↗](https://alvaroberrio23242-eng.github.io/aventura-antioquena-web/) | [Código ↗](https://github.com/alvaroberrio23242-eng/aventura-antioquena-web) |
