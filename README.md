@@ -9,7 +9,7 @@
 </p>
 
 <!-- DEMOS:AUTO-START -->
-![Demos online](https://img.shields.io/badge/Demos-7%2F8%20online-yellow)
+![Demos online](https://img.shields.io/badge/Demos-8%2F8%20online-brightgreen)
 <!-- DEMOS:AUTO-END -->
 
 ## 👋 Sobre mí
@@ -74,7 +74,7 @@ graph TD
 | 🎸 **RockQuest** | 🟡 Online (despertando) | [Ver ↗](https://rockquest.onrender.com/) | [Código ↗](https://github.com/alvaroberrio23242-eng/rockquest) |
 | 🏟️ **Aventura Antioqueña** | 🟢 Online | [Ver ↗](https://alvaroberrio23242-eng.github.io/aventura-antioquena-web/) | [Código ↗](https://github.com/alvaroberrio23242-eng/aventura-antioquena-web) |
 | 🌐 **Portfolio Hub** | 🟢 Online | [Ver ↗](https://alvaroberrio23242-eng.github.io/portfolio-hub/) | [Código ↗](https://github.com/alvaroberrio23242-eng/portfolio-hub) |
-| 🛡️ **CodeAudit** | 🔴 Offline | [Ver ↗](https://codeaudit-zxc5.onrender.com/) | 🔒 Privado |
+| 🛡️ **CodeAudit** | 🟡 Online (despertando) | [Ver ↗](https://codeaudit-zxc5.onrender.com/) | 🔒 Privado |
 | 🎬 **LAP Video** | 🟡 Online (despertando) | [Ver ↗](https://lap-video.onrender.com/) | 🔒 Privado |
 | 🎤 **Benja Karaoke** | 🚧 En desarrollo | [Ver ↗](https://alvaroberrio23242-eng.github.io/benja-karaoque/karaoke.html) | [Código ↗](https://github.com/alvaroberrio23242-eng/benja-karaoque) |
 | 💰 **Berrío Budget** | 🚧 En desarrollo | [Ver ↗](https://berrio-budget.vercel.app/) | 🔒 Privado |
