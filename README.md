@@ -1,7 +1,7 @@
 # Álvaro Benjamín Berrío
 **Backend Python (Flask) · APIs · Automatización de pruebas · IA aplicada (RAG)**
 
-## 👉 [Ver mi portafolio](https://portfolio-hub-90zb.onrender.com/)
+## 👉 [Ver mi portafolio](https://berrio-ai-platform.onrender.com/)
 
 <!-- DEMOS:AUTO-START -->
 ![Demos online](https://img.shields.io/badge/Demos-8%2F8%20online-brightgreen)
