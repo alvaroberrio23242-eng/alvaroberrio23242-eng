@@ -31,7 +31,7 @@ FIN_PROYECTOS = "<!-- PROJECTS:AUTO-END -->"
 
 ESTADOS = {
     "online": "\U0001F7E2 Online",
-    "despertando": "\U0001F7E1 Online (despertando)",
+    "despertando": "\U0001F7E2 Online",
     "offline": "\U0001F534 Offline",
     "wip": "\U0001F6A7 En desarrollo",
     "pausada": "\u23F8\uFE0F Demo en pausa",
