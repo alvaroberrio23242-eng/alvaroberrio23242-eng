@@ -1,6 +1,6 @@
 <h1 align="center">Álvaro Benjamín Berrío</h1>
 <p align="center"><b>Desarrollador Python (Flask) · Backend · Pruebas automatizadas · IA aplicada (RAG)</b></p>
-<p align="center">Medellín, Colombia · Busco mi primera oportunidad como aprendiz o desarrollador junior (remoto o Medellín)<br><i>Open to junior / apprentice remote backend roles</i></p>
+<p align="center">Medellín, Colombia ·junior (remoto o Medellín)<br><i>Open to junior / apprentice remote backend roles</i></p>
 
 <p align="center">
   <a href="mailto:berriobenjamin16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
